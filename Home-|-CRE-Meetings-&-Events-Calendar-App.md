@@ -1,6 +1,6 @@
 # Overview
 This solution is comprised of some SharePoint list customizations and Power Automate flows for reporting and notification. 
-* [SharePoint Site | Corporate Real Estate] (https://alaskaair.sharepoint.com/sites/CorporateRealEstate/SitePages/Meetings%20and%20Events.aspx)
+* [SharePoint Site | Corporate Real Estate](https://alaskaair.sharepoint.com/sites/CorporateRealEstate/SitePages/Meetings%20and%20Events.aspx)
 * [SharePoint List | GTC Meetings & Events](https://alaskaair.sharepoint.com/sites/CorporateRealEstate/Lists/GTC%20Events/AllItems.aspx)
 
 ## Power Automate Flows - Active
